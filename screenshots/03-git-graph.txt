@@ -1,0 +1,21 @@
+*   d922b9e (HEAD -> dev, origin/dev) merge: feature/chat 并入 dev
+|\  
+| * b7a6217 (origin/feature/chat, feature/chat) feat(chat): 接入 DeepSeek 官方模型(chat/reasoner)，流式对话与思考过程联调通过
+|/  
+*   55d8e10 merge: feature/docs 并入 dev
+|\  
+| * 0b77550 (origin/feature/docs, feature/docs) docs: 补充测试报告，记录已验证项与待开通项
+|/  
+*   69c70f6 merge: feature/chore 并入 dev
+|\  
+| * e84ed99 (origin/feature/chore, feature/chore) chore: 补充 env 示例与 lockfile，移除多余包文件和草稿
+|/  
+*   eee2328 merge: feature/frontend 并入 dev
+|\  
+| * 4031da6 (origin/feature/frontend, feature/frontend) feat(frontend): 登录注册、会话侧栏、SSE 流式渲染、Markdown、模型与开关栏
+|/  
+*   59b52cc merge: feature/backend 并入 dev
+|\  
+| * fafeea0 (origin/feature/backend, feature/backend) feat(backend): 注册登录、会话 CRUD、SSE 流式对话、思考/搜索/模型切换
+|/  
+* ad0e4a8 (origin/main, main) chore: 项目骨架、文档与 Docker 编排配置

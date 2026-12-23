@@ -74,3 +74,16 @@ docker compose up --build
 - `main`：受保护，仅通过 PR 合入；
 - `dev`：集成分支；
 - `feature/*`：从 dev 切出，开发完成合回 dev。
+
+## 远程仓库与交付记录
+- 远程：https://github.com/SheepY-ai/deepseek-chat
+- PR：#1 `dev → main`，已合并（10 commits 合入 main，合并提交 `217e5e2`）。
+- main 保护规则：必须通过 PR 合并、禁止直推/强推、禁止删除分支。
+- 交付截图目录：`screenshots/`
+  - `01-PR-merged.png`：PR 已合并页面。
+  - `03-git-graph.txt`：本地 Git 分支合并历史图（终端执行 `git log --graph --oneline --all --decorate` 即可截图）。
+  - 分支保护规则网页截图：登录后打开仓库 Settings → Branches → main 规则页补拍。
+
+## 模型配置
+- Flash：`deepseek-chat`；v4 Pro（深度思考）：`deepseek-reasoner`。
+- 密钥与本地配置仅放在 `backend/.env`（已 gitignore，不入库），入库仅 `.env.example`。
