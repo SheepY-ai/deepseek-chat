@@ -1,0 +1,24 @@
+# 环境变量 / 密钥
+.env
+.env.local
+backend/.env
+
+# 前端
+node_modules/
+dist/
+frontend/dist/
+
+# 后端
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Docker 数据
+mysql-data/
+
+# 编辑器 / 系统
+.idea/
+.vscode/
+.DS_Store
