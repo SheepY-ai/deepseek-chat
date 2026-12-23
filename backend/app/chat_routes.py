@@ -110,9 +110,8 @@ def chat_stream(
         "messages": llm_messages,
         "stream": True,
     }
-    # 联网搜索：方舟 Web Search 工具（字段名以官方文档为准）
-    if payload.enable_search:
-        request_body["tools"] = [{"type": "web_search"}]
+    # 联网搜索：开关状态已记入消息记录；所接服务若支持 Web Search 工具，
+    # 再在此处按其文档注入 tools。当前 DeepSeek 官方不接受该工具参数，故不注入，避免 400。
 
     headers = {
         "Authorization": f"Bearer {settings.llm_api_key}",
